@@ -1,0 +1,32 @@
+﻿# primeiro_flutter Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2026-02-20
+
+## Active Technologies
+- Dart SDK ^3.11.0 (null-safety mandatory) + `flutter/material.dart`, `provider` (already in project), `dart:math` (SDK) (001-bhaskara-formula)
+- None (no persistence; in-memory state only) (001-bhaskara-formula)
+
+- Dart (SDK ^3.11.0), Flutter 3.x + `provider` (state management), `flutter_lints` (already in project) (001-extensible-calculator)
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+# Add commands for Dart (SDK ^3.11.0), Flutter 3.x
+
+## Code Style
+
+Dart (SDK ^3.11.0), Flutter 3.x: Follow standard conventions
+
+## Recent Changes
+- 001-bhaskara-formula: Added Dart SDK ^3.11.0 (null-safety mandatory) + `flutter/material.dart`, `provider` (already in project), `dart:math` (SDK)
+
+- 001-extensible-calculator: Added Dart (SDK ^3.11.0), Flutter 3.x + `provider` (state management), `flutter_lints` (already in project)
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
